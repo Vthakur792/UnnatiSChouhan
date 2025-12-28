@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "Cardia",
+  "description": "Professional heart health analysis and cardiovascular diagnostic assistant."
+}
